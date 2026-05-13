@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "a1b2c3d4-1111-2222-3333-444455556666",
+    "position": 1,
+    "filepath": "src/pages/slides/TitleSlide.tsx",
+    "title": "Нүүр хуудас",
+    "description": "Оюутны мэдээлэл, бие даалтын гарчиг",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-2222-3333-4444-555566667777",
+    "position": 2,
+    "filepath": "src/pages/slides/IntroSlide.tsx",
+    "title": "Оршил",
+    "description": "Сонгосон 5 багцын товч тайлбар",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-3333-4444-5555-666677778888",
+    "position": 3,
+    "filepath": "src/pages/slides/Packages1Slide.tsx",
+    "title": "http + shared_preferences",
+    "description": "HTTP хүсэлт болон локал хадгалалтын багцууд",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-4444-5555-6666-777788889999",
+    "position": 4,
+    "filepath": "src/pages/slides/Packages2Slide.tsx",
+    "title": "provider + lottie",
+    "description": "State management болон анимейшн багцууд",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-5555-6666-7777-888899990000",
+    "position": 5,
+    "filepath": "src/pages/slides/Packages3Slide.tsx",
+    "title": "qr_flutter",
+    "description": "QR код үүсгэх багцын дэлгэрэнгүй тайлбар",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-6666-7777-8888-999900001111",
+    "position": 6,
+    "filepath": "src/pages/slides/ConclusionSlide.tsx",
+    "title": "Дүгнэлт",
+    "description": "Бие даалтаар юу сурсан мэдсэн",
+    "speakerNotes": ""
+  }
+]
